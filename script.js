@@ -33,6 +33,7 @@ const DATA=[
   ]},
   {id:"ai", title:"ИИ-чаты и ассистенты", color:"--c-ai", links:[
     {n:"Claude",          u:"https://claude.ai/new"},
+    {n:"Claude Duet",     u:"https://claude.ai/duet"},
     {n:"ChatGPT",         u:"https://chat.openai.com/"},
     {n:"Google Labs",     u:"https://labs.google/"},
     {n:"Gemini",          u:"https://gemini.google.com/u/1/app?hl=ru"},
